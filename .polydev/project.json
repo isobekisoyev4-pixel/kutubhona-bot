@@ -1,0 +1,14 @@
+{
+  "name": "kutubhona bot",
+  "templateId": "bot_grammy",
+  "useTypeScript": false,
+  "agent": {
+    "profile": "light",
+    "planApproval": true,
+    "askUser": true
+  },
+  "ai": {
+    "provider": "free_ai_default",
+    "model": ""
+  }
+}
